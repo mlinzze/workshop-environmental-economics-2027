@@ -1,0 +1,23 @@
+title: Environmental Economics Workshop
+description: "4–5 February 2027 at ÖkoHaus Frankfurt. An environmental economics workshop for researchers in Frankfurt, Darmstadt, Mainz and the wider region."
+lang: en
+markdown: kramdown
+timezone: Europe/Berlin
+
+# Local links are document-relative, so any GitHub Pages repository name works.
+contact_name: "Prof. Dr. Manuel Linsenmeier"
+email: linsenmeier@c3s.uni-frankfurt.de
+date_label: "4–5 February 2027"
+venue: "ÖkoHaus Frankfurt"
+address: "Kasseler Straße 1a, 60486 Frankfurt am Main"
+map_url: "https://www.google.com/maps/search/?api=1&query=%C3%96koHaus%20Frankfurt%2C%20Kasseler%20Stra%C3%9Fe%201a%2C%2060486%20Frankfurt%20am%20Main"
+calendar: assets/files/workshop.ics
+
+exclude:
+  - README.md
+  - _preview.html
+  - _preview-program.html
+  - _preview-registration.html
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//C3S Frankfurt//Environmental Economics Workshop 2027//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270204-environmental-economics@c3s.uni-frankfurt.de
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Environmental Economics Workshop
+LOCATION:ÖkoHaus Frankfurt\, Kasseler Straße 1a\, 60486 Frankfurt am Main
+DESCRIPTION:Goethe University Frankfurt\nContact: Prof. Dr. Manuel
+  Linsenmeier (linsenmeier@c3s.uni-frankfurt.de)
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
