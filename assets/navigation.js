@@ -1,3 +1,13 @@
+// E-mail addresses are kept out of the page source as plain text and assembled here.
+// With JavaScript disabled they stay readable as "name [at] domain".
+document.querySelectorAll(".mail").forEach(element => {
+  const address = `${element.dataset.user}@${element.dataset.domain}`;
+  const link = document.createElement("a");
+  link.href = `mailto:${address}`;
+  link.textContent = address;
+  element.replaceChildren(link);
+});
+
 // With JavaScript disabled the navigation remains a visible list of links.
 const menu = document.querySelector(".menu-switch");
 const nav = document.getElementById("navigation");

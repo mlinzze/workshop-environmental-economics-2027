@@ -103,9 +103,8 @@
       <div class="wrap pair">
         <div>
           <h2 id="contact-title">Contact</h2>
-          <p><strong>{{ site.contact_name }}</strong><br><a href="https://www.c3s-frankfurt.de/">Center for Critical Computational Studies</a><br>Goethe University Frankfurt</p>
+          <p><strong>{{ site.contact_name }}</strong><br><a href="https://www.c3s-frankfurt.de/">Center for Critical Computational Studies</a><br>Goethe University Frankfurt<br>{% include email.html %}</p>
         </div>
-        <a class="email" href="mailto:{{ site.email }}">{% include icon.html name="mail" %}{{ site.email }}</a>
       </div>
     </section>
     {% endif %}

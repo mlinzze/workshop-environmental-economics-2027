@@ -1,0 +1,1 @@
+{% comment %}Address without a plain "@" or mailto link in the page source; assets/navigation.js turns it into a link.{% endcomment %}{% assign mail = site.email | split: "@" %}<span class="mail" data-user="{{ mail[0] }}" data-domain="{{ mail[1] }}">{{ mail[0] }} [at] {{ mail[1] }}</span>

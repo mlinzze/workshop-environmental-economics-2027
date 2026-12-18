@@ -54,7 +54,7 @@ A paper title must not contain `|`, `*` or `_`; write `\|`, `\*` or `\_` if one 
 
 ### Registration and downloads
 
-- The **Register to attend** button at the top of the homepage opens `registration.html`. Edit the notice in `registration.md`. The email address comes from `_config.yml`. The site no longer links to the registration form.
+- The **Register to attend** button at the top of the homepage opens `registration.html`. Edit the notice in `registration.md`. The email address comes from `_config.yml` and is inserted with `_includes/email.html`, which keeps it out of the page source as a plain address to reduce spam; `assets/navigation.js` turns it into a link in the browser. The site no longer links to the registration form.
 - The calendar entry reserves both days because session times were not specified. Its end date is exclusive. Update `assets/files/workshop.ics` separately if the dates, venue or timing change.
 - The footer links to the center’s imprint and privacy pages. Review those links for your hosting arrangement before publication. Directions and maps are external links. The page itself loads no trackers, external fonts or embedded services.
 

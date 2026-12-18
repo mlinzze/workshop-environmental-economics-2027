@@ -8,4 +8,4 @@ description: "Official registration is now closed. If you are interested in atte
 
 ## Official registration is now closed.
 
-If you’re interested in attending, please contact Manuel Linsenmeier at [{{ site.email }}](mailto:{{ site.email }}).
+If you’re interested in attending, please contact Manuel Linsenmeier at {% include email.html %}.
